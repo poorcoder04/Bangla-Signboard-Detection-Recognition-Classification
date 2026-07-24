@@ -1,0 +1,48 @@
+image_path               ,predicted_labels         ,"confidence score
+"
+/tmp/bangla_eval_wr405z5i/test_00001.jpg,খানরসি রি্ফার্মেসী,0.0014
+/tmp/bangla_eval_wr405z5i/test_00002.jpg,এেজম া ব্জন ্যালিমিটেড,0.0054
+/tmp/bangla_eval_wr405z5i/test_00003.jpg,ন্ারতব ব্যাংক লিমিটেড,0.1897
+/tmp/bangla_eval_wr405z5i/test_00004.jpg,মাওলা ক্লথ ষ্টোর,0.5824
+/tmp/bangla_eval_wr405z5i/test_00005.jpg,রুপথসা ষ্টোর,0.0298
+/tmp/bangla_eval_wr405z5i/test_00006.jpg,ডে্লাইট ফার্মেসী,0.1760
+/tmp/bangla_eval_wr405z5i/test_00007.jpg,এাজারা যা ব্াংর,0.0003
+/tmp/bangla_eval_wr405z5i/test_00008.jpg,শাহরইব স্াি রস্না র,0.0159
+/tmp/bangla_eval_wr405z5i/test_00009.jpg,রার িভ ি ারস্ল্সোর,0.0012
+/tmp/bangla_eval_wr405z5i/test_00010.jpg,মেডা ব্যা ্েল ড স্কটুক,0.0007
+/tmp/bangla_eval_wr405z5i/test_00011.jpg,এনর্সএ া্ি ্যাবদলসর,0.0027
+/tmp/bangla_eval_wr405z5i/test_00012.jpg,শনহোারব ফা্মেসি,0.1313
+/tmp/bangla_eval_wr405z5i/test_00013.jpg,সোাী ফার্মেসী,0.0887
+/tmp/bangla_eval_wr405z5i/test_00014.jpg,ররহান ষ্টোর,0.2373
+/tmp/bangla_eval_wr405z5i/test_00015.jpg,মিকেফপেপ এ ষ্টোর,0.0564
+/tmp/bangla_eval_wr405z5i/test_00016.jpg,বিোযাফ ষ্টোর,0.1092
+/tmp/bangla_eval_wr405z5i/test_00017.jpg,মাহফুজ ষ্টোর,0.6837
+/tmp/bangla_eval_wr405z5i/test_00018.jpg,সাউারস বর ন র্টাএ সি,0.0219
+/tmp/bangla_eval_wr405z5i/test_00019.jpg,"প্রা এযাুকল ,সিই্িভল সি",0.0006
+/tmp/bangla_eval_wr405z5i/test_00020.jpg,আেি সািভন্ ার িলে টসী,0.0002
+/tmp/bangla_eval_wr405z5i/test_00021.jpg,মের হপ ার্েনার্মেলসী,0.0051
+/tmp/bangla_eval_wr405z5i/test_00022.jpg,সোনালী ব্যাংক লিমিটেড,0.7135
+/tmp/bangla_eval_wr405z5i/test_00023.jpg,মায্ম সার সর্ ন্ল সর,0.0016
+/tmp/bangla_eval_wr405z5i/test_00024.jpg,মাড়ে িরে াহইট স্কুল,0.0361
+/tmp/bangla_eval_wr405z5i/test_00025.jpg,অগ্রণী ব্যাংক লিমিটেড,0.8349
+/tmp/bangla_eval_wr405z5i/test_00026.jpg,ননটভ ীর ষ্টোর,0.0005
+/tmp/bangla_eval_wr405z5i/test_00027.jpg,সাহা্টকনর্াি কিন বস্ট়,0.0004
+/tmp/bangla_eval_wr405z5i/test_00028.jpg,এ্তর ্যাংক বিশং ্এল সি,0.0013
+/tmp/bangla_eval_wr405z5i/test_00029.jpg,বিসুদিমা ফার্মেসী,0.0518
+/tmp/bangla_eval_wr405z5i/test_00030.jpg,বার্বী এমেলাদটস্টোর,0.0043
+/tmp/bangla_eval_wr405z5i/test_00031.jpg,নারফই্ার ষ্টিক ল,0.0076
+/tmp/bangla_eval_wr405z5i/test_00032.jpg,পনরা লিমিটিনডিা ্ম সি,0.0077
+/tmp/bangla_eval_wr405z5i/test_00033.jpg,এন া্মল ফুা পনর্মেসী,0.0139
+/tmp/bangla_eval_wr405z5i/test_00034.jpg,বুন়তা ব্ো বাব্কুল,0.0002
+/tmp/bangla_eval_wr405z5i/test_00035.jpg,উন্া ব্যাংক লিলটসড,0.0306
+/tmp/bangla_eval_wr405z5i/test_00036.jpg,শাহীন ক্যােট স্কুল,0.4976
+/tmp/bangla_eval_wr405z5i/test_00037.jpg,জনউাট তযারাইটিজ ষ্টোর,0.0701
+/tmp/bangla_eval_wr405z5i/test_00038.jpg,মেসা ্বিান ক্গ কলিমিটেড,0.0336
+/tmp/bangla_eval_wr405z5i/test_00039.jpg,আায়ের ন্যাক ব্িট টল,0.0010
+/tmp/bangla_eval_wr405z5i/test_00040.jpg,হমারান ষ্টোর,0.7186
+/tmp/bangla_eval_wr405z5i/test_00041.jpg,আারমান ষ্টোর,0.6815
+/tmp/bangla_eval_wr405z5i/test_00042.jpg,প্যারত্ ব্যাংক লিমিটেড,0.2551
+/tmp/bangla_eval_wr405z5i/test_00043.jpg,সোনালী ব ্ল র্জন ড্টের,0.0722
+/tmp/bangla_eval_wr405z5i/test_00044.jpg,প্রাতবযর ব্মা ইেিমিটেড,0.0012
+/tmp/bangla_eval_wr405z5i/test_00045.jpg,নিকশাম ষ্টোর,0.2326
+/tmp/bangla_eval_wr405z5i/test_00046.jpg,মিছি স্টোর,0.0443
