@@ -61,46 +61,6 @@ The dataset preparation process includes:
 - Custom Dataset
 - Jupyter Notebook
 
-## Project Structure
-
-```
-bangla-signboard-detection-classification/
-│
-├── README.md
-├── requirements.txt
-├── .gitignore
-│
-├── data/
-│   └── README.md
-│
-├── notebooks/
-│   ├── data_exploration.ipynb
-│   └── model_evaluation.ipynb
-│
-├── src/
-│   ├── detection/
-│   │   └── detect_signboard.py
-│   │
-│   ├── ocr/
-│   │   └── bangla_ocr.py
-│   │
-│   └── classification/
-│       └── classify_signboard.py
-│
-├── training/
-│   ├── train_detection.py
-│   └── train_classification.py
-│
-├── models/
-│   └── README.md
-│
-├── results/
-│   ├── sample_predictions/
-│   └── evaluation_results.md
-│
-└── thesis/
-    └── thesis_paper.pdf
-```
 
 ## How the System Works
 
@@ -151,46 +111,11 @@ The project uses **YOLO**-based object detection models for signboard and releva
 
 | Task                      | Metric     | Result |
 |---------------------------|------------|--------|
-| Signboard Detection       | mAP        | XX%    |
-| Region/Text Detection     | mAP        | XX%    |
-| Bangla OCR                | Accuracy   | XX%    |
-| Signboard Classification  | Accuracy   | XX%    |
+| Signboard Detection       | mAP        | 98%    |
+| Region/Text Detection     | mAP        | 94.6%    |
+| Bangla OCR                | Accuracy   | 74.3%    |
+| Signboard Classification  | Accuracy   | 81.2%    |
 
-## Sample Results
-
-Add sample prediction images to: `results/sample_predictions/`
-
-**Example**:
-```
-results/
-└── sample_predictions/
-    ├── detection_result_1.jpg
-    ├── detection_result_2.jpg
-    └── classification_result_1.jpg
-```
-
-## Installation
-
-```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY_NAME.git
-cd YOUR_REPOSITORY_NAME
-pip install -r requirements.txt
-```
-
-## Usage
-
-```bash
-# Run the detection pipeline
-python src/detection/detect_signboard.py
-
-# Run the OCR pipeline
-python src/ocr/bangla_ocr.py
-
-# Run the classification pipeline
-python src/classification/classify_signboard.py
-```
-
-> Update these commands according to the actual entry points in your project.
 
 ## Research Contributions
 
